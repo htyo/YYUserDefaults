@@ -10,6 +10,7 @@
 #endif
 #endif
 
+#import "YYUserDefaults.h"
 
 FOUNDATION_EXPORT double YYUserDefaultsVersionNumber;
 FOUNDATION_EXPORT const unsigned char YYUserDefaultsVersionString[];

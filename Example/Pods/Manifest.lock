@@ -4,7 +4,7 @@ PODS:
   - FBSnapshotTestCase/Core (2.1.4)
   - FBSnapshotTestCase/SwiftSupport (2.1.4):
     - FBSnapshotTestCase/Core
-  - YYUserDefaults (0.1.0)
+  - YYUserDefaults (1.0.0)
 
 DEPENDENCIES:
   - FBSnapshotTestCase
@@ -20,7 +20,7 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   FBSnapshotTestCase: 094f9f314decbabe373b87cc339bea235a63e07a
-  YYUserDefaults: a5cb28a130cde201405733228211ea7166ccca1b
+  YYUserDefaults: de42c89c8d9aa89c9f07651c8a3f9b4b9446d807
 
 PODFILE CHECKSUM: 4acdb24e6147c67d23d7dc3e560f8eac2878c5a4
 
