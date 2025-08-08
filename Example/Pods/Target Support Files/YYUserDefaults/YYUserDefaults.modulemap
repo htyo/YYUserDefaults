@@ -1,0 +1,6 @@
+framework module YYUserDefaults {
+  umbrella header "YYUserDefaults-umbrella.h"
+
+  export *
+  module * { export * }
+}
